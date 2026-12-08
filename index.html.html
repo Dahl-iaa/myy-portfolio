@@ -4,14 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <<<<<<< HEAD
     <title>Software engineering student Portfolio</title>
+    =======
+    <title>Abigiya | Software Engineering Student</title>
+    <meta
+      name="description"
+      content="Abigiya's software engineering and cybersecurity portfolio."
+    />
+    >>>>>>> e2ed11b (update myy-portfolio)
 
-    <!-- Connect the external CSS file -->
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <!-- Header and Navigation -->
+    <!-- HEADER AND NAVIGATION -->
     <header>
       <nav class="navbar">
         <a href="#" class="logo">&lt;Abigiya /&gt;</a>
@@ -19,19 +26,23 @@
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <button id="theme-toggle" type="button">Switch Theme</button>
+
         <button id="theme-toggle" class="theme-toggle" type="button">
           Light mode
         </button>
       </nav>
     </header>
 
-    <!-- Hero Section -->
+    <!-- HERO SECTION -->
     <section class="hero">
       <p class="terminal-text">root@portfolio:~$ whoami</p>
+
+      <!-- Temporary profile placeholder -->
+      <div class="profile-placeholder" aria-label="Profile placeholder">A</div>
 
       <h1>Hi, I'm <span>Abigiya</span></h1>
 
@@ -44,19 +55,28 @@
       <a href="#projects" class="btn">Explore My Work</a>
     </section>
 
-    <!-- About Section -->
+    <!-- ABOUT SECTION -->
     <section id="about" class="section">
       <h2 class="section-title">About <span>Me</span></h2>
 
       <div class="card">
         <p>
           Hello! I'm a software engineering student passionate about
-          programming, web development, networking, and cybersecurity.
+          programming, web development, networking, and cybersecurity. I enjoy
+          exploring technology, solving problems, and developing my technical
+          skills.
         </p>
+        <div class="hero-image-container">
+          <img
+            src="images/hero-cyber.png"
+            alt="Cybersecurity workstation with a digital security shield"
+            class="hero-image"
+          />
+        </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- SKILLS SECTION -->
     <section id="skills" class="section">
       <h2 class="section-title">My <span>Skills</span></h2>
 
@@ -67,39 +87,145 @@
         </div>
 
         <div class="skill-card">
-          <h3>Cybersecurity</h3>
-          <p>Developing security knowledge</p>
+          <h3>CSS</h3>
+          <p>Website styling and layouts</p>
         </div>
+
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Learning interactive programming</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Networking</h3>
+          <p>Understanding network fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Linux</h3>
+          <p>Learning operating system commands</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Cybersecurity</h3>
+          <p>Exploring security fundamentals</p>
+        </div>
+      </div>
+
+      <!-- TECHNICAL SKILLS TABLE -->
+      <h3 class="table-heading">Technical Skills Overview</h3>
+
+      <div class="table-container">
+        <table class="skills-table">
+          <thead>
+            <tr>
+              <th>Technology</th>
+              <th>Category</th>
+              <th>Learning Focus</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>HTML</td>
+              <td>Web Development</td>
+              <td>Page Structure</td>
+            </tr>
+
+            <tr>
+              <td>CSS</td>
+              <td>Web Development</td>
+              <td>Styling and Layout</td>
+            </tr>
+
+            <tr>
+              <td>JavaScript</td>
+              <td>Programming</td>
+              <td>Interactivity</td>
+            </tr>
+
+            <tr>
+              <td>Networking</td>
+              <td>Computer Networks</td>
+              <td>Network Fundamentals</td>
+            </tr>
+
+            <tr>
+              <td>Linux</td>
+              <td>Operating Systems</td>
+              <td>Command Line</td>
+            </tr>
+
+            <tr>
+              <td>Cybersecurity</td>
+              <td>Information Security</td>
+              <td>Security Fundamentals</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+      <h2 class="section-title">My <span>Education</span></h2>
+
+      <div class="card">
+        <h3>Software Engineering</h3>
+        <p>
+          Currently studying software engineering and developing knowledge in
+          programming, computer systems, networking, and software development.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
     <section id="projects" class="section">
       <h2 class="section-title">My <span>Projects</span></h2>
 
+      <!-- PROJECT FILTER BUTTONS -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+
+        <button class="filter-btn" data-filter="web">Web Development</button>
+
+        <button class="filter-btn" data-filter="learning">Learning</button>
+      </div>
+
       <div class="projects-container">
-        <div class="project-card">
+        <div class="project-card" data-category="web">
           <p class="project-number">PROJECT_01</p>
+
           <h3>Personal Portfolio</h3>
+
           <p>
-            A personal website created using HTML and CSS to showcase my skills,
-            interests, and progress.
+            A personal website created using HTML, CSS, and JavaScript to
+            showcase my skills, interests, and progress.
           </p>
+
           <span class="tag">HTML</span>
           <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
         </div>
 
-        <div class="project-card">
+        <div class="project-card" data-category="learning">
           <p class="project-number">PROJECT_02</p>
-          <h3>Coming Soon...</h3>
-          <p>I'm working toward building more projects and learning</p>
-          <span class="tag">Learning</span>
-          <span class="tag">Development</span>
+
+          <h3>Cybersecurity Learning Journey</h3>
+
+          <p>
+            Exploring networking, Linux, programming, and cybersecurity
+            fundamentals through continuous learning.
+          </p>
+
+          <span class="tag">Networking</span>
+          <span class="tag">Linux</span>
+          <span class="tag">Security</span>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- CONTACT SECTION -->
     <section id="contact" class="section">
       <h2 class="section-title">Get In <span>Touch</span></h2>
 
@@ -113,11 +239,17 @@
       </div>
     </section>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
+      <<<<<<< HEAD
       <p>&copy; 2026 Abigiya | Built with HTML and CSS and js.</p>
+      =======
+      <p>&copy; 2026 Abigiya | Built with HTML, CSS and JavaScript</p>
+
+      >>>>>>> e2ed11b (update myy-portfolio)
       <p class="footer-text">Keep learning. Keep building. Stay secure.</p>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
